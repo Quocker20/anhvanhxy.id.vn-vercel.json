@@ -50,6 +50,14 @@
       "destination": "https://assignment43-beta.vercel.app/:match*"
     },
     {
+      "source": "/backend-assignment/",
+      "destination": "https://web-rbac-app.vercel.app/"
+    },
+    {
+      "source": "/backend-assignment/:match*",
+      "destination": "https://web-rbac-app.vercel.app/:match*"
+    },
+    {
       "source": "/portfolio/",
       "destination": "https://quocker20-github-io.vercel.app/"
     },
