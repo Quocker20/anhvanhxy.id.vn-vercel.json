@@ -90,8 +90,8 @@
       "destination": "https://kilogram-web.vercel.app/"
     },
     {
-      "source": "/kilogram/:match*",
-      "destination": "https://kilogram-web.vercel.app/:match*"
+      "source": "/kilogram/(.*)",
+      "destination": "https://kilogram-web.vercel.app/$1"
     },
     {
       "source": "/",
