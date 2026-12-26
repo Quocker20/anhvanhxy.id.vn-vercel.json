@@ -94,6 +94,14 @@
       "destination": "https://kilogram-web.vercel.app/$1"
     },
     {
+      "source": "/smart-market/",
+      "destination": "https://smart-market-web-ten.vercel.app/"
+    },
+    {
+      "source": "/smart-market/(.*)",
+      "destination": "https://smart-market-web-ten.vercel.app/$1"
+    },
+    {
       "source": "/",
       "destination": "https://quocker20-github-io.vercel.app/"
     },
